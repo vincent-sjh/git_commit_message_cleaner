@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-commit-message-cleaner"
+version = "0.1.0"
+description = "Rewrite git commit messages using an LLM from diffs"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+]
+
+[project.scripts]
+git-commit-message-cleaner = "git_commit_message_cleaner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
